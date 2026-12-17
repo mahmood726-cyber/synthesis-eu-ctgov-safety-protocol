@@ -1,0 +1,25 @@
+ranks 120 150
+  A_parsed: 23
+  B_parsed: 23
+  ae_section: 23
+  both_have_deaths: 13
+  both_tabular: 23
+  cells_deaths_ae_compared: 62
+  cells_deaths_compared: 62
+  cells_exposed_compared: 62
+  cells_sae_compared: 62
+  eu_results_page: 26
+  final: 23
+  nct_absent: 4
+  nct_same: 22
+  not_final_or_blank: 3
+  placeholder_notice: 0
+  same_completion_date: 20
+  same_denominators: 22
+  same_group_count: 22
+  same_total_exposed: 22
+  trials_deaths_ae_disagree: 0
+  trials_deaths_disagree: 0
+  trials_exposed_disagree: 0
+  trials_sae_disagree: 0
+flow {'01 no EU results page': 4, '02 no tabular EU safety data': 3, '07 completion dates differ or missing': 3, '08 different number of reporting groups': 1, 'comparable': 19}

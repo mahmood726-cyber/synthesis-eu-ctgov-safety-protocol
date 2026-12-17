@@ -1,0 +1,26 @@
+ranks 60 120
+  A_parsed: 35
+  B_parsed: 35
+  ae_section: 35
+  both_have_deaths: 21
+  both_tabular: 34
+  cells_deaths_ae_compared: 114
+  cells_deaths_compared: 114
+  cells_exposed_compared: 114
+  cells_sae_compared: 114
+  eu_results_page: 44
+  final: 35
+  nct_absent: 11
+  nct_different: 1
+  nct_same: 32
+  not_final_or_blank: 9
+  placeholder_notice: 0
+  same_completion_date: 30
+  same_denominators: 33
+  same_group_count: 34
+  same_total_exposed: 33
+  trials_deaths_ae_disagree: 0
+  trials_deaths_disagree: 0
+  trials_exposed_disagree: 0
+  trials_sae_disagree: 0
+flow {'01 no EU results page': 16, '02 no tabular EU safety data': 9, '03 no tabular ClinicalTrials.gov safety data': 1, '05 EU page names a different NCT number': 1, '07 completion dates differ or missing': 4, '09 different group denominators': 1, 'comparable': 28}
